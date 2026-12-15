@@ -1,0 +1,25 @@
+1,Wala Kan Ala El-Bal,90
+2,Matloub 3a2eleyain,95
+3,Naseeb,100
+4,Clayface,110
+5,Whalefall,105
+6,Hope,155
+7,Sense and Sensibility,135
+8,Other Mommy,95
+9,Dune: Part Three,0
+10,Avengers: Doomsday (Infinity Vision),0
+11,Verity,120
+12,Heart of the Beast,100
+13,Street Fighter,120
+14,Resident Evil,90
+15,The Odyssey,175
+16,Mahmoud El Tany,105
+17,Avengers Endgame: Encore (Infinity Vision),185
+18,Spider-Man: Brand New Day,145
+19,The Smurfs Timeless Adventure Volume 2,80
+20,The Magic Faraway Tree,110
+21,The Dino Family,95
+22,Moscow Cairo,110
+23,The Influencer Project,100
+24,The Mongoose,95
+25,Wildwood,130
